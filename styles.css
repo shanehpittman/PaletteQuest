@@ -1,0 +1,245 @@
+/* Palette Quest link page
+   Colors follow the live social kit (royal blue / navy on Storybook Cream)
+   plus the brand palette neutrals. Text is never yellow, coral, or lagoon. */
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("fonts/Fredoka.woff") format("woff");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/Nunito.woff") format("woff");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --cream: #FFF6E6;
+  --sand: #F2DFC0;
+  --navy: #1D3A6B;
+  --blue: #2F6DB5;
+  --deep-teal: #0E6B67;
+  --coral: #FF6F5E;
+  --yellow: #FFC83D;
+  --lagoon: #1FB5AC;
+  --text: #1D3A6B;
+  --radius: 1.25rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(255, 200, 61, 0.22), transparent 60%),
+    var(--cream);
+  color: var(--text);
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+  font-weight: 450;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--blue); }
+a:hover { color: var(--navy); }
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  background: var(--navy);
+  color: var(--cream);
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.5rem;
+  z-index: 10;
+}
+.skip:focus { top: 1rem; }
+
+.wrap {
+  width: min(40rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3.5rem;
+}
+
+header {
+  text-align: center;
+  padding: 1.25rem 0 0.5rem;
+}
+
+.logo {
+  width: min(28rem, 100%);
+  margin: 0 auto 0.75rem;
+}
+
+.tagline {
+  font-family: "Fredoka", "Varela Round", sans-serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  color: var(--navy);
+  margin: 0 0 0.75rem;
+}
+
+.bio {
+  margin: 0 auto 1.75rem;
+  max-width: 34rem;
+  text-align: center;
+}
+
+.eyebrow {
+  font-family: "Fredoka", "Varela Round", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin: 0 0 0.85rem;
+  text-align: center;
+}
+
+.books { display: grid; gap: 1.25rem; }
+
+.book {
+  background: #fffdf8;
+  border: 2px solid var(--sand);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(29, 58, 107, 0.06);
+}
+
+.book a.cover-link {
+  display: block;
+  background: var(--sand);
+}
+
+.book img.cover {
+  width: 100%;
+  aspect-ratio: 800 / 1035;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.book-body { padding: 1.1rem 1.2rem 1.3rem; }
+
+.book h2 {
+  font-family: "Fredoka", "Varela Round", sans-serif;
+  font-weight: 650;
+  font-size: 1.45rem;
+  line-height: 1.25;
+  margin: 0 0 0.35rem;
+  color: var(--navy);
+}
+
+.byline {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  color: var(--blue);
+}
+
+.book p { margin: 0 0 1rem; }
+
+.btn {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--cream) !important;
+  text-decoration: none;
+  font-family: "Fredoka", "Varela Round", sans-serif;
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 0 rgba(29, 58, 107, 0.35);
+}
+.btn:hover, .btn:focus-visible {
+  background: var(--blue);
+  color: var(--cream) !important;
+}
+
+.soon, .about, .socials, footer {
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fffdf8;
+  border: 2px solid var(--sand);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.25rem 1.3rem;
+}
+
+.about h2, .socials h2, .soon h2 {
+  font-family: "Fredoka", "Varela Round", sans-serif;
+  font-weight: 650;
+  font-size: 1.35rem;
+  color: var(--navy);
+  margin: 0 0 0.6rem;
+  text-align: center;
+}
+
+.about p, .soon p { margin: 0 0 0.7rem; }
+.about p:last-child, .soon p:last-child { margin-bottom: 0; }
+
+.social-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.social-list a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--navy);
+  background: var(--cream);
+  border: 2px solid var(--sand);
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  font-weight: 700;
+}
+.social-list a:hover, .social-list a:focus-visible {
+  border-color: var(--blue);
+  background: #fff;
+}
+
+.social-list svg {
+  flex: 0 0 auto;
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: var(--navy);
+}
+
+.handle {
+  margin-left: auto;
+  font-weight: 600;
+  color: var(--blue);
+  font-size: 0.95rem;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.95rem;
+  padding-top: 0.5rem;
+}
+footer p { margin: 0 0 0.4rem; }
+.ai {
+  font-weight: 800;
+  color: var(--navy);
+}
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
